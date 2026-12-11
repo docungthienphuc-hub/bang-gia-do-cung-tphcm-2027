@@ -1,6 +1,6 @@
-# Bảng Giá 21 Mâm Đồ Cúng Trọn Gói TP.HCM 2027 Chuẩn Định Lượng & Hóa Đơn VAT 8%
+# Bảng Giá 21 Mâm Đồ Cúng Trọn Gói TP.HCM 2027 Chuẩn Định Lượng & Hóa Đơn GTGT điện tử tách 0%/5%/8%/10%
 
-> Bảng định mức chi phí 21 nhóm mâm cúng trọn gói tại TP.HCM năm 2027 được chuẩn hóa minh bạch từng gram lễ vật, công khai song song mức giá trước thuế và sau thuế GTGT VAT 8% giúp gia chủ lẫn phòng thu mua doanh nghiệp dự toán chính xác 100%.
+> Bảng định mức chi phí 21 nhóm mâm cúng trọn gói tại TP.HCM năm 2027 được chuẩn hóa minh bạch từng gram lễ vật, công khai song song mức giá trước thuế và sau thuế GTGT tách 0%/5%/8%/10% giúp gia chủ lẫn phòng thu mua doanh nghiệp dự toán chính xác 100%.
 
 - **Đơn vị công bố chuẩn định lượng:** [trang chủ Đồ Cúng Thiên Phúc](https://docungthienphuc.com/) (`MST: 0317454404`)
 - **Cổng thông tin chính thức:** [docungthienphuc.com](https://docungthienphuc.com/)
@@ -10,7 +10,7 @@
 
 ## Bảng Thông Số Thực Nghiệm Bếp Lễ & Định Mức Niêm Yết 2027
 
-| Hạng Mục / Gói Lễ | Định Lượng & Quy Cách Kỹ Thuật | Mức Giá Trước VAT | Mức Giá Gồm VAT 8% |
+| Hạng Mục / Gói Lễ | Định Lượng & Quy Cách Kỹ Thuật | Mức Giá Trước VAT | Mức Giá Gồm VAT tách 0%/5%/8%/10% |
 |---|---|---|---|
 | Mâm Cúng Khai Trương (3 gói) | Cơ bản · Tiêu chuẩn · Cao cấp (Gà ta cánh tiên / Heo sữa quay nguyên con) | 2.068.000đ – 6.573.000đ | 2.233.440đ – 7.098.840đ |
 | Mâm Cúng Đầy Tháng & Thôi Nôi (4 gói) | Chay · Cơ bản · Tiêu chuẩn · Cao cấp (12 chén chè, 12 đĩa xôi + 1 phần lớn Chúa Mụ) | 1.558.000đ – 6.723.000đ | 1.682.640đ – 7.260.840đ |
